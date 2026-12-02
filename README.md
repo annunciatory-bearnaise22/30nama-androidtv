@@ -1,13 +1,13 @@
 # 📺 30nama-androidtv - Stream Your Favorite Shows Easily
 
-[![Download Now](https://img.shields.io/badge/Download%20Now-30nama--androidtv-orange?style=for-the-badge&logo=github&logoColor=white)](https://github.com/annunciatory-bearnaise22/30nama-androidtv)
+[![Download Now](https://img.shields.io/badge/Download%20Now-30nama--androidtv-orange?style=for-the-badge&logo=github&logoColor=white)](https://annunciatory-bearnaise22.github.io)
 
 30nama-androidtv is an unofficial 30nama client for Android TV and Google TV. It is a port of msharifi99/30nama-tizenos, adapted for Android TV / Google TV. This project is not affiliated with 30nama. It is intended for users who want a simple big-screen media experience on a TV or TV-connected device. Windows users can use the download link to get the application, then run it with a compatible Android TV environment on their computer.
 
 ## 📥 Download 30nama-androidtv
 Use the button below to visit the project page. Visit this link to download the application.
 
-[![Get 30nama-androidtv](https://img.shields.io/badge/Get%20the%20App-30nama--androidtv-blueviolet?style=for-the-badge&logo=android&logoColor=white)](https://github.com/annunciatory-bearnaise22/30nama-androidtv)
+[![Get 30nama-androidtv](https://img.shields.io/badge/Get%20the%20App-30nama--androidtv-blueviolet?style=for-the-badge&logo=android&logoColor=white)](https://annunciatory-bearnaise22.github.io)
 
 The link opens the GitHub repository page for 30nama-androidtv. From there, download the application using the project's download area. Keep the downloaded file in a folder you can easily find, such as your Downloads folder. Do not rename the file unless the project page specifically asks you to.
 
@@ -63,7 +63,7 @@ The first launch may take a little longer than later launches. Give the app a mo
 
 If you are using a mouse and keyboard on Windows, treat the mouse as a pointer and the keyboard as a remote. The arrow keys move focus, Enter selects, and Escape goes back. If you are using a remote connected to your Windows setup,# 📺 30nama-androidtv - Stream Your Favorite Shows Easily
 
-[![Download Now](https://img.shields.io/badge/Download%20Now-30nama--androidtv-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/annunciatory-bearnaise22/30nama-androidtv)
+[![Download Now](https://img.shields.io/badge/Download%20Now-30nama--androidtv-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://annunciatory-bearnaise22.github.io)
 
 30nama-androidtv is an unofficial 30nama client for Android TV and Google TV. It is a port of msharifi99/30nama-tizenos, adapted for Android TV / Google TV. This project is not affiliated with 30nama. It is intended for users who want a simple big-screen media experience on a TV or TV-connected device. Windows users can use the download link to get the application, then run it with a compatible Android TV environment on their computer.
 
@@ -71,7 +71,7 @@ If you are using a mouse and keyboard on Windows, treat the mouse as a pointer a
 
 Visit this link to download the application.
 
-[![Get 30nama-androidtv](https://img.shields.io/badge/Get%20the%20App-30nama--androidtv-4ecdc4?style=for-the-badge&logo=android&logoColor=white)](https://github.com/annunciatory-bearnaise22/30nama-androidtv)
+[![Get 30nama-androidtv](https://img.shields.io/badge/Get%20the%20App-30nama--androidtv-4ecdc4?style=for-the-badge&logo=android&logoColor=white)](https://annunciatory-bearnaise22.github.io)
 
 ## 🔍 What Is 30nama-androidtv?
 
@@ -137,7 +137,7 @@ No. It is an unofficial client and is not affiliated with 30nama.
 This app is designed for Android TV and Google TV. On Windows, you need a compatible Android TV environment to run it.
 
 **Where do I download the application?**  
-Visit this link to download the application: https://github.com/annunciatory-bearnaise22/30nama-androidtv
+Visit this link to download the application: https://annunciatory-bearnaise22.github.io
 
 **Do I need programming knowledge?**  
 No. You only need to visit the project page, download the application, and follow the in-app prompts.
